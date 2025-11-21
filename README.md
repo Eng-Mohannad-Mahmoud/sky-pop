@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Sky Pop
 
-# Run and deploy your AI Studio app
+Sky Pop is a fast-paced arcade-style balloon popping game. Your mission is simple: pop as many balloons as you can, rack up points, and survive as long as possible. The game focuses on quick reflexes, accuracy, and chaining pops for higher scores.
 
-This contains everything you need to run your app locally.
+**Core idea**
+- Pop balloons that appear from the bottom or sides of the screen before they float away.
+- Some balloons grant extra points, multipliers, or power-ups; others may cause penalties if hit.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1ZpZj5Hf3Dx_UJutyVZUBJuylxgjh7krm
+How to play
+- Watch the playfield for incoming balloons and pop them by clicking/tapping (or the primary input for your device).
+- Prioritize special balloons (bonus or multiplier) to increase your score faster.
+- Avoid hazardous objects or balloons that reduce your lives or score.
 
-## Run Locally
+Controls
+- Mouse / touch: tap or click balloons to pop them.
+- Keyboard (if supported): use the spacebar or dedicated keys if enabled in the game settings.
 
-**Prerequisites:**  Node.js
+Scoring & goals
+- Each popped balloon grants points; special balloons give bonus points or multipliers.
+- Chains or consecutive pops without misses may increase your score multiplier.
+- The primary goal is to achieve the highest score before losing all lives or reaching a time limit.
 
+Tips
+- Focus on high-value balloons first when they're available.
+- Keep moving your cursor (or finger) to react quickly to new balloons.
+- Learn spawn patterns to anticipate groups and create combos.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Author
+- Eng-Mohannad-Mahmoud
+
+Enjoy the game — try to beat your high score! If you want this README to include controls mapping or exact scoring rules from the code, tell me and I will extract them and update this file.
