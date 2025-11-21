@@ -5,6 +5,9 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ mode }) => {
     const env = loadEnv(mode, '.', '');
     return {
+      //base: '/<REPO_NAME>/',
+      base: '/sky-pop/',
+      // base set for GitHub Pages (repo: sky-pop). Set to '/' for a user site root.
       server: {
         port: 3000,
         host: '0.0.0.0',
